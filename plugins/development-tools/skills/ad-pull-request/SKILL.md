@@ -1,5 +1,5 @@
 ---
-name: pull-request
+name: ad-pull-request
 description: Use when creating a pull-request (or merge-request) — whether the user explicitly asks to open one, or it's the final step of finishing a task — to get the title language, format, and description content right.
 ---
 
@@ -8,7 +8,7 @@ description: Use when creating a pull-request (or merge-request) — whether the
 ## Rules
 
 - **Language:** pull-request messages in English, regardless of the conversation language.
-- **Format:** Conventional Commits — `<type>(<scope>): <description>` (types: feat, fix, docs, style, refactor, test, chore, ...). Scope optional. Same convention as the `commit` skill's title format.
+- **Format:** Conventional Commits — `<type>(<scope>): <description>` (types: feat, fix, docs, style, refactor, test, chore, ...). Scope optional. Same convention as the `ad-commit` skill's title format.
 - **Context:** explains why the change is needed. When relevant, explain in 1-2 sentences how the system currently works, limited to the scope the PR touches (not a global overview).
 - **Length:**
   * Context should be a few sentences: most often 1 or 2 max, plus 1-2 more when explaining how the system works. Cap to 5 for complex cases. Prefer bullet-points over long sentences.

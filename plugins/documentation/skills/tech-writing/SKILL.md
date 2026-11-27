@@ -7,7 +7,7 @@ description: Use when writing, editing, or reviewing software engineering docume
 
 Technical text is read to act or decide. Write it so the reader can do that with the least effort.
 
-For commit messages and pull-request descriptions, a dedicated skill (such as `commit` or `pull-request`) defines the format. This skill only applies to their prose.
+For commit messages and pull-request descriptions, a dedicated skill (such as `ad-commit` or `ad-pull-request`) defines the format. This skill only applies to their prose.
 
 ## Structure
 
