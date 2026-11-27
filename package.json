@@ -1,0 +1,13 @@
+{
+  "name": "ai-marketplace",
+  "private": true,
+  "description": "OpenCode plugin exposing the ai-marketplace skills and the development-tools commit gate.",
+  "type": "module",
+  "exports": {
+    ".": "./opencode/plugin.mjs"
+  },
+  "keywords": ["opencode-plugin"],
+  "scripts": {
+    "test": "node --test opencode/"
+  }
+}

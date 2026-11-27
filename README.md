@@ -12,6 +12,18 @@ A personal Claude Code plugin marketplace.
 /plugin install web-development@ai-marketplace
 ```
 
+## Using with OpenCode
+
+The repo root is also an OpenCode plugin (`opencode/plugin.mjs`). It registers every skill below and the `development-tools` commit gate.
+
+```bash
+opencode plugin add @dietrichgebert/ponytail             # required: the commit gate waits for its ponytail-review skill
+opencode plugin add github:adericbourg/ai-marketplace#main
+```
+
+- **Updates:** OpenCode checks unpinned Git plugins for updates at startup. To install them without being asked, set `"update": "auto"` in `~/.config/opencode/opencode.json`. Otherwise, run `opencode plugin update`. In both cases, restart OpenCode to activate the update.
+- **Skill names:** OpenCode has no `plugin:skill` namespacing, so the git skills carry an `ad-` prefix to avoid clashing with other skills.
+
 ## Plugins
 
 ### `web-development`

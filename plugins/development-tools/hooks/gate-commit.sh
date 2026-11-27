@@ -17,5 +17,5 @@ if [ "$(cat "$marker" 2>/dev/null)" = "$current" ]; then
   exit 0
 fi
 
-echo "Staged changes haven't been reviewed — run the ponytail:ponytail-review skill first, then retry the commit." >&2
+echo "Staged changes haven't been reviewed — run the ponytail-review skill first, then retry the commit." >&2
 exit 2
