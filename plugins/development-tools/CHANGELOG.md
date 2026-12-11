@@ -1,5 +1,18 @@
 # Changelog
 
+## [2.0.0](https://github.com/adericbourg/ai-marketplace/compare/development-tools-v1.1.2...development-tools-v2.0.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **development-tools:** the skills are now invoked as development-tools:ad-commit and development-tools:ad-pull-request.
+
+### Features
+
+* **development-tools:** add ad-plan-test skill ([fe54d56](https://github.com/adericbourg/ai-marketplace/commit/fe54d56a301672f515de1e7910da2adfbec94e15))
+* **development-tools:** prefix commit and pull-request skills with ad- ([dc35d5b](https://github.com/adericbourg/ai-marketplace/commit/dc35d5bbf4cd8641740f03e750fd97eb6fa7ea1e))
+* **development-tools:** ship marketplace skills and commit gate as an OpenCode plugin ([67a0962](https://github.com/adericbourg/ai-marketplace/commit/67a0962dcbd18e14f09c7e01f7860e7dfcc8d68f))
+
 ## [1.1.2](https://github.com/adericbourg/ai-marketplace/compare/development-tools-v1.1.1...development-tools-v1.1.2) (2026-11-10)
 
 
