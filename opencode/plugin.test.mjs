@@ -8,7 +8,7 @@ test('readSkills_registersEveryMarketplaceSkill', () => {
 
   // Then
   assert.deepEqual(skills.map((s) => s.id).sort(), [
-    'ad-commit', 'ad-pull-request', 'design-doc-checklist', 'low-tech-web',
+    'ad-commit', 'ad-plan-test', 'ad-pull-request', 'design-doc-checklist', 'low-tech-web',
     'obsidian-sheet', 'tech-writing', 'web-eco-design',
   ]);
   const commit = skills.find((s) => s.id === 'ad-commit');

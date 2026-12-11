@@ -49,6 +49,7 @@ Depends on the `ponytail` marketplace. Register it before installing:
 |---|---|
 | `ad-commit` | When creating a git commit — whether explicitly requested, part of finishing a task, or automatic — to get the message language, format, signing, and attribution right. |
 | `ad-pull-request` | When creating a pull-request (or merge-request) — whether explicitly requested or as the final step of finishing a task — to get the title language, format, and description content right. |
+| `ad-plan-test` | When writing an implementation plan that writes code or changes tests, to list the names of the tests it creates and updates so the plan reviewer sees the real scope of the change. |
 
 ### `documentation`
 
