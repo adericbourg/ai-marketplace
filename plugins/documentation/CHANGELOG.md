@@ -1,5 +1,16 @@
 # Changelog
 
+## [2.0.0](https://github.com/adericbourg/ai-marketplace/compare/documentation-v1.3.0...documentation-v2.0.0) (2026-12-11)
+
+
+### ⚠ BREAKING CHANGES
+
+* **development-tools:** the skills are now invoked as development-tools:ad-commit and development-tools:ad-pull-request.
+
+### Features
+
+* **development-tools:** prefix commit and pull-request skills with ad- ([dc35d5b](https://github.com/adericbourg/ai-marketplace/commit/dc35d5bbf4cd8641740f03e750fd97eb6fa7ea1e))
+
 ## [1.3.0](https://github.com/adericbourg/ai-marketplace/compare/documentation-v1.2.0...documentation-v1.3.0) (2026-10-19)
 
 
