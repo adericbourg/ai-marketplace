@@ -6,5 +6,5 @@ set -euo pipefail
 input="$(cat)"
 
 if echo "$input" | grep -q 'ponytail-review'; then
-  git -C "$CLAUDE_PROJECT_DIR" diff --cached | shasum -a 256 > "$CLAUDE_PROJECT_DIR/.git/.ponytail-reviewed"
+  git -C "$CLAUDE_PROJECT_DIR" diff --cached | shasum -a 256 > "$(git -C "$CLAUDE_PROJECT_DIR" rev-parse --absolute-git-dir)/.ponytail-reviewed"
 fi

@@ -10,7 +10,7 @@ if ! echo "$command" | grep -Eq '(^|[;&|]|\s)git\s+commit(\s|$)' || echo "$comma
   exit 0
 fi
 
-marker="$CLAUDE_PROJECT_DIR/.git/.ponytail-reviewed"
+marker="$(git -C "$CLAUDE_PROJECT_DIR" rev-parse --absolute-git-dir)/.ponytail-reviewed"
 current="$(git -C "$CLAUDE_PROJECT_DIR" diff --cached | shasum -a 256)"
 
 if [ "$(cat "$marker" 2>/dev/null)" = "$current" ]; then
