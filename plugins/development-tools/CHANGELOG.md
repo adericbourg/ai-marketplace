@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.0.1](https://github.com/adericbourg/ai-marketplace/compare/development-tools-v2.0.0...development-tools-v2.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **development-tools:** support git worktrees in the commit gate ([7283e6d](https://github.com/adericbourg/ai-marketplace/commit/7283e6d719a85d7da8dff3a0e607a8e3a954a30a))
+
 ## [2.0.0](https://github.com/adericbourg/ai-marketplace/compare/development-tools-v1.1.2...development-tools-v2.0.0) (2026-12-11)
 
 
